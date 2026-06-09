@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedBull</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+
+    <nav>
+
+        <span class="navItems" onclick="navTo('s1')">
+            <img src="../assets/icons/home.png" alt="empresa">
+            <a class="navWords">Sobre</a>
+        </span>
+
+        <span class="navItems" onclick="navTo('s2')">
+            <img src="../assets/icons/shopping-bag.png" alt="produtos">
+            <a class="navWords">Produtos</a>
+        </span>
+
+        <span class="navItems" onclick="navTo('s3')">
+            <img src="../assets/icons/play.png "alt="vídeo">
+            <a class="navWords">Vídeo</a>
+        </span>
+
+        <span class="navItems" onclick="navTo('s4')">
+            <img src="../assets/icons/chat.png" alt="contato">
+            <a class="navWords">Contato</a>
+        </span>
+
+    </nav>
+
+
+    <main>
+
+
+        <section id="s1">
+                <h1>RedBull</h1>
+                <h2>RedBull te dá Asas</h2>
+
+        </section>
+
+
+
+        <section id="s2">
+            <div class="card">
+                <img width="300px" height="auto" src="../assets/images/image-removebg-preview.png" alt="original">
+                <div>
+                    <h4>RedBull Original</h4>
+                    <p>Bebida energética conhecida pelo sabor marcante, levemente adocicado e com notas cítricas. Sua fórmula combina cafeína, taurina, vitaminas do complexo B e açúcar</p>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <img width="300px" height="auto" src="../assets/images/image-removebg-preview (1).png" alt="tropical">
+                <div>
+                    <h4>RedBull Tropical</h4>
+                    <p>Versão com sabor inspirado em frutas tropicais. Possui um perfil mais refrescante, doce e frutado. Oferecendo energia e disposição com um sabor mais leve e tropical.</p>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <img width="300px" height="auto" src="../assets/images/image-removebg-preview (2).png" alt="açai">
+                <div>
+                    <h4>RedBull Açaí</h4>
+                    <p>Seu sabor lembra frutas vermelhas com o toque característico do Açaí, trazendo uma mistura levemente doce, refrescante e marcante. Oferecendo energia e disposição com o gosto do Açaí. 
+</p>
+                </div>
+            </div>
+
+        </section>
+
+
+
+        <section id="s3">
+            <iframe class="vid" src="https://www.youtube.com/embed/h8hG4_B-ACY?si=xwPFRnnKR0AD2gWX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+
+
+
+        <section id="s4">
+            <h3>CONTATO</h3>
+            <div class="formulario">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" placeholder="Digite o seu nome">
+
+
+                <label for="assunto">Mensagem:</label>
+                <textarea id="assunto" placeholder="Digite sua mensagem"></textarea>
+
+                <button onclick="enviar()">ENVIAR</button>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <a href="https://www.facebook.com" target="_blank">
+            <img width="40px" src="../assets/icons/facebook.png" alt="facebook">
+        </a>
+        <a href="https://www.instagram.com" target="_blank">
+            <img width="40px" src="../assets/icons/instagram.png" alt="instagram">
+        </a>
+        <a href="https://www.linkedin.com" target="_blank">
+            <img width="40px" src="../assets/icons/linkedin.png" alt="linkedin">
+        </a>
+    </footer>
+
+</body>
+
+
+
+
+<source><script src="./script.js"></script>
+
+</html>
